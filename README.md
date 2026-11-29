@@ -311,7 +311,7 @@ The code handles the `class_create()` change in kernel 6.4, so it builds on olde
 ## Repository structure
 
 ```
-.
+
 ├── vchardev.c        The kernel module (the driver)
 ├── test_app.c        User-space program that writes to and reads from the device
 ├── Makefile          Builds the module and the test program
