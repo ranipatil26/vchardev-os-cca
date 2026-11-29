@@ -2,19 +2,6 @@
 
 A Linux kernel module that creates a virtual character device, `/dev/vchardev`, backed by a buffer in kernel memory. A user-space program talks to it with the ordinary `open()`, `read()`, `write()` and `close()` system calls, and every operation is logged to the kernel log so you can watch it happen.
 
-**Operating Systems (1BCS304) · CCA · Project 28**
-BMS Institute of Technology and Management, Department of CSE, 2026-27
-Guide: Dr. Vinutha K, Associate Professor
-
-## Team
-
-| Member | USN | Part of the project |
-|---|---|---|
-| Rani Gavadu Patil | 1TE25CS224 | Module init and cleanup, device registration |
-| Rahul Raj | 1BY25CS243 | File operations: open, read, write, release |
-| Gaurang Kumar | 1BY25CS110 | Test application, Makefile, build and load/unload testing |
-| Rachit Arora | 1BY25CS238 | Experiments, `dmesg` analysis, report and GitHub upload |
-
 ## What this project shows
 
 - How a loadable kernel module is built, loaded and unloaded.
