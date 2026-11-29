@@ -2,41 +2,26 @@
 
 A Linux kernel module that creates a virtual character device, `/dev/vchardev`, backed by a buffer in kernel memory. A user-space program talks to it with the ordinary `open()`, `read()`, `write()` and `close()` system calls, and every operation is logged to the kernel log so you can watch it happen.
 
-**Operating Systems (1BCS304) · CCA · Project 28 · Simple Virtual Character Device Driver**
-BMS Institute of Technology and Management, Department of CSE, 2026-27
-Guide: Dr. Vinutha K, Associate Professor
-
 No hardware is needed. The whole project runs on any Ubuntu machine or virtual machine, so you can follow this guide from a blank Windows laptop. Tested on Ubuntu Server 24.04.5 LTS (kernel 6.8.0-151-generic, gcc 13.3.0) inside VirtualBox on Windows.
 
 ## Contents
-
-1. [Team](#team)
-2. [What this project shows](#what-this-project-shows)
-3. [Quick start](#quick-start)
-4. [Step 1: Get an Ubuntu machine](#step-1-get-an-ubuntu-machine)
-5. [Step 2: Log in and check the internet](#step-2-log-in-and-check-the-internet)
-6. [Step 3: Install the build tools](#step-3-install-the-build-tools)
-7. [Step 4: Get the code](#step-4-get-the-code)
-8. [Step 5: Build the driver](#step-5-build-the-driver)
-9. [Step 6: Load it and test it](#step-6-load-it-and-test-it)
-10. [Step 7: Unload the driver](#step-7-unload-the-driver)
-11. [Experiments](#experiments)
-12. [How it works](#how-it-works)
-13. [Code walkthrough](#code-walkthrough)
-14. [Troubleshooting](#troubleshooting)
-15. [Repository structure](#repository-structure)
-16. [Key concepts](#key-concepts)
-17. [Limitations and future scope](#limitations-and-future-scope)
-18. [References](#references)
-
-## Team
-
-| Member | USN | Part of the project |
-|---|---|---|
-| Rani Gavadu Patil | 1TE25CS224 | Module init and cleanup, device registration |
-| Rahul Raj | 1BY25CS243 | File operations: open, read, write, release |
-| Gaurang Kumar | 1BY25CS110 | Test application, Makefile, build and load/unload testing |
-| Rachit Arora | 1BY25CS238 | Experiments, `dmesg` analysis, report and GitHub upload |
+1. [What this project shows](#what-this-project-shows)
+2. [Quick start](#quick-start)
+3. [Step 1: Get an Ubuntu machine](#step-1-get-an-ubuntu-machine)
+4. [Step 2: Log in and check the internet](#step-2-log-in-and-check-the-internet)
+5. [Step 3: Install the build tools](#step-3-install-the-build-tools)
+6. [Step 4: Get the code](#step-4-get-the-code)
+7. [Step 5: Build the driver](#step-5-build-the-driver)
+8. [Step 6: Load it and test it](#step-6-load-it-and-test-it)
+9. [Step 7: Unload the driver](#step-7-unload-the-driver)
+10. [Experiments](#experiments)
+11. [How it works](#how-it-works)
+12. [Code walkthrough](#code-walkthrough)
+13. [Troubleshooting](#troubleshooting)
+14. [Repository structure](#repository-structure)
+15. [Key concepts](#key-concepts)
+16. [Limitations and future scope](#limitations-and-future-scope)
+17. [References](#references)
 
 ## What this project shows
 
