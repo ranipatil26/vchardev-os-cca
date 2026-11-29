@@ -27,19 +27,19 @@ Guide: Dr. Vinutha K, Associate Professor
 
 **1. Build the module and the test program**
 
-![make clean and make output](screenshots/01-build.jpg)
+![make clean and make output](screenshots/01-build.png)
 
 **2. Load the module, check the device file, test with echo and cat**
 
-![insmod, ls -l and echo/cat test](screenshots/02-load-and-shell-test.jpg)
+![insmod, ls -l and echo/cat test](screenshots/02-load-and-shell-test.png)
 
 **3. Run the test application and read the kernel log**
 
-![test_app output and dmesg log](screenshots/03-test-app-and-kernel-log.jpg)
+![test_app output and dmesg log](screenshots/03-test-app-and-kernel-log.png)
 
 **4. Experiment: load with a 16-byte buffer, then unload**
 
-![buffer_size=16 experiment and rmmod](screenshots/04-buffer-size-experiment.jpg)
+![buffer_size=16 experiment and rmmod](screenshots/04-buffer-size-experiment.png)
 
 ## How it works
 
