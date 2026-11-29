@@ -1,0 +1,10 @@
+# Build output (rebuilt with make)
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+.*.cmd
+.tmp_versions/
+test_app
